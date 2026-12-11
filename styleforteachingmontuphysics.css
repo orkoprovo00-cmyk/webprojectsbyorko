@@ -1,0 +1,341 @@
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  vertical-align: middle;
+}
+  #icon-trigger:checked ~.math-for-series .math {
+      opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  }
+  #icon-trigger:checked ~.math-for-parallel .math-parallel {
+      opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  }
+  
+  #icon-trigger:checked ~.heading {
+      max-height:500px;
+  }
+  #parallel-check:checked ~ .all .math-for-series {
+      display:none;
+  }
+  #series-check:checked ~.all .math-for-parallel {
+      display:none;
+  }
+  .math, .math-parallel{
+      color:grey;
+      font-family: Space Mono;
+      padding-left:22px;
+      transition:max-height 1s ease-in-out;
+      opacity: 0;
+      padding-bottom:10px;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+  }
+  .hide {
+      display:none;
+  }
+  .icon-container {
+  transition:transform 0.5 iss ease-in-out;
+  }
+  #icon-trigger:checked ~.heading .icon-container {
+  transform: rotateX(180deg);
+}
+  
+  .heading {
+      display:flex;
+      justify-content: space-between;
+      align-items:center;
+      transition:max-height 1s ease-in-out;
+  }
+  .why {
+      padding-left:20px;
+      color:whitesmoke;
+      font-family: Space Mono, Monospace;
+      font-size: 15px;
+  }
+  .icon {
+      padding-right:20px;
+      color:whitesmoke;
+      font-size: 15px; 
+      padding-top:10px;
+      transition:transform 0.4s ease;
+  }
+.explain {
+            background-color:#131827;
+            border-radius: 50px;
+            margin-top: 4vh;
+            max-height:5vh;
+            overflow:hidden;
+            transition:max-height 1s ease-out;
+        }
+        .explain:has(#icon-trigger:checked) {
+            max-height:40vh;
+        }
+        .about-low {
+            color:grey;
+            font-family:Space Mono, Monospace;
+            font-size:20px;
+        }
+         * {
+            border:0;
+            padding:0;
+            margin:0;
+        }
+        .title-bar {
+            background-color:#131b2c;
+            font-family:Space Mono;
+            color:#f0f6fc;
+            padding-left:10px;
+            font-size:3vw;
+            margin-bottom:4vh;
+            text-align: center;
+            
+        }
+        body {
+            background-color:#090D16;
+        }
+        .header {
+            color:#58afff;
+            font-family:Space Mono;
+            font-size:5vw;
+            padding-left:10px;
+        }
+        .assist-header {
+            font-family:Space Mono;
+            color:#c9d1d9;
+            padding-left:10px;
+            font-size:2.5vw;
+        }
+        .buttons {
+            display:flex;
+            border:3px solid #303e5d;
+            border-radius:100px;
+            justify-content:center;
+            align-items: center;
+            margin:60px;
+            font-family:Space Mono;
+            justify-content: space-between;
+        }
+        #parallel-check:checked ~.buttons > .parallel {
+            display:flex;
+            background-color:#1f6feb;
+            padding:10px;
+            margin-left:0px;
+            font-size:3vw;
+            border-radius:50px;
+            color:white;
+        }
+        #series-check:checked ~ .buttons > .series {
+            display:flex;
+            background-color:#1f6feb;
+            padding:10px;
+            margin-left:0px;
+            font-size:3vw;
+            border-radius:50px;
+            color:white;
+            }
+         .hidden-checkbox1 {
+            display:none;
+            }
+        .hidden-checkbox {
+          display:none;
+        }
+        .series,.parallel {
+            display:flex;
+            padding:10px;
+            padding-left:5px;
+            margin-left:0px;
+            font-size:3vw;
+            border-radius:50px;
+            color:#8b949e;
+            transition: all 0.5s ease;
+        }
+        .bulb60w {
+           display:grid;
+           background-color:#131827;
+           width:98vw;
+           border-radius:20px;
+           place-items:center;
+           border:0.5vw solid #090D16;
+           transition: all 0.9s ease-in-out;
+        }
+        
+        .bulb40w {
+          display:grid;
+           background-color:#131827;
+           width:98vw;
+           border-radius:20px;
+           border:0.5vw solid #090D16;
+           place-items:center;
+           margin-top:40px;
+           transition: all 0.9s ease-in-out;
+        }
+        .bulb-A-header {
+            color:white;
+            font-size:20px;
+            font-family:Space Mono,Monospace;
+        }
+        .resistance {
+           font-family:Space Mono, Monospace;
+           color:grey;
+           font-size:12px;
+        }
+        #parallel-check:checked ~ .all .bulb60w {
+    border: 0.5vw solid #ffb703;
+    }   
+        #series-check:checked ~.all .bulb40w {
+           border: 0.5vw solid #ffb703; 
+        }
+        #series-check:checked ~ .all .bulb40w .about-low {
+            display:none;
+        }
+        #parallel-check:checked ~.all .bulb60w .about-low {
+            display:none;
+        }
+        #parallel-check:checked ~.all .bulb40w .about-bulb60w {
+            display:none;
+        }
+          #series-check:checked ~.all .bulb60w .about-bulb60w {
+            display:none;
+        }
+        .bulb {
+            height:64px;
+            width:64px;
+            border-radius:50%;
+            background-color:white;
+            border:5px solid #ffe066;
+        }
+        .bulbdim {
+            height:64px;
+            width:64px;
+            border-radius:50%;
+            background-color:white;
+            border:5px solid #ffe066;
+        }
+        .outer-bulb {
+            height:62px;
+            width:62px;
+            border-radius:50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top:20px;
+        }
+        #parallel-check:checked ~ .all .bulb60w .outer-bulb {
+            border:15px solid rgba(255, 183, 3, 0.6);
+        }
+        #series-check:checked ~ .all .bulb60w .outer-bulb {
+            border:15px solid rgba(255, 183, 3, 0.3);
+        }
+        #series-check:checked ~ .all .bulb40w .outer-bulbdim {
+            border:15px solid rgba(255, 183, 3, 0.6);
+        }
+        #parallel-check:checked ~ .all .bulb40w .outer-bulbdim {
+            border:15px solid rgba(255, 183, 3, 0.3);
+        }
+        .outer-bulbdim {
+            height:62px;
+            width:62px;
+            border-radius:50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top:20px;
+        }
+          .about-bulb60w {
+              color:#ffb703;
+              font-size:20px;
+              margin-top:10px;
+              font-family:Space Mono, Monospace;
+          } 
+           .bulb60w-explanation {
+               font-family:Space Mono,Monospace;
+               color:grey;
+               font-size:12px;
+               padding-bottom:5px;
+           }
+           .bulb40w-explanation {
+               font-family:Space Mono,Monospace;
+               color:grey;
+               font-size:12px;
+               padding-bottom:10px;
+           }
+           #parallel-check:checked ~.all .bulb40w .bulb40w-explanation {
+               display:none;
+           }
+         #series-check:checked ~ .all .bulb60w .bulb60w-explanation {
+               display:none;
+           }  
+           .credits {
+margin-top:20px;
+margin-bottom:40px;
+background-image: linear-gradient(90deg,rgba(42, 123, 155, 1) 30%, rgba(87, 199, 133, 1) 60%, rgba(237, 221, 83, 1) 100%);
+color: transparent;
+background-clip:text;
+font-family:Space Mono,Monospace;
+text-align:center;
+width:content-width;
+}
+    @media screen and (min-width: 715px) {
+     .bulb-boxes {
+        display: flex;
+        flex-direction:row;
+        flex-wrap:nowrap;
+        width:100%;
+        gap:2vw;
+        align-items:flex-start;
+        }
+    .bulb60w, .bulb40w {
+        width:49%;
+        height:auto;
+        margin:0;
+        padding:0;
+        }
+     .outer-bulbdim {
+         height:5vh;
+         width:5vh;
+     }
+      .outer-bulb{
+         height:5vh;
+         width:5vh;
+     }
+      .bulbdim {
+         height:5vh;
+         width:5vh;
+     }
+      .bulb {
+         height:5vh;
+         width:5vh;
+     }
+     .bulb-A-header{
+         font-size:3vw;
+     }
+     .resistance {
+         font-size:2vw;
+     }
+     .about-bulb60w {
+         font-size:30px;
+     }
+     .about-low {
+         font-size:30px;
+     }
+     .bulb40w-explanation,.bulb60w-explanation {
+         font-size:15px;
+         padding-left:10px;
+     }
+         .parallel:hover,.series:hover {
+            background-color:rgba(31, 111, 235, 0.5);
+             color:rgba(255,255,255,0.5);
+             }
+        .explain {
+            max-height:2.5vh;
+        }
+    }
+          

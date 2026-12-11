@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="styleforteachingmontuphysics.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=expand_circle_down" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>How Electricity Works</title>
+</head>
+<body>
+    <div class="title-bar">How physics works😏</div>
+    <h1 class="header"> First Principles circuit ⚡</h1>
+    <p class="assist-header"> Describing Joule Dissipation and Equivalent resistance</p>
+  <div>
+      <input type="radio" class="hidden-checkbox" id="parallel-check"name="button" checked>
+      <input type="radio" class="hidden-checkbox1" id="series-check" name="button"> 
+       <div class="buttons"><label for="parallel-check" class="parallel" >Parallel Mode </label>
+  <label for="series-check" class="series">Series Mode</label></div>
+  <div class="all">
+  <div class="bulb-boxes">
+         <div class="bulb60w"><h1 class="bulb-A-header">Bulb A: 220V,60W</h1> <p class="resistance">R=806.7Ω (lower resistance)</p> <div class="outer-bulb"><div class="bulb"></div>
+    </div>
+    <h1 class="about-bulb60w">BLAZING LUMINESCENCE</h1> <h1 class="about-low">Standard Emissions </h1> 
+    <p class="bulb60w-explanation">p=v²/r lower r draws more power and more glow</p>
+      </div>
+      <!-- The 40W bulb will go here -->
+      <div class="bulb40w"> <h1 class="bulb-A-header">Bulb B: 220V,40W</h1> <p class="resistance">R=1210 Ω (higher resistance)</p>
+      <div class="outer-bulbdim"><div class="bulbdim">
+      </div></div>
+      <h1 class="about-bulb60w">BLAZING LUMINESCENCE</h1> <h1 class="about-low">Standard Emissions </h1> <p class="bulb40w-explanation">p=i²r higher resistance means more power and more glow</p>
+      </div>
+      </div>
+      <div class="explain">
+           <input type="checkbox" id="icon-trigger" class="hide">
+            <div class="heading"><p class="why">Explanation </p>
+    <label for="icon-trigger"class="icon-container"><p class="icon"><span class="material-symbols-outlined">
+expand_circle_down
+</span></label></div> <div class="math-for-series"><p class="math">
+We know that from the fundamental definition of Power (P) = <math display="inline">
+    <mfrac>
+      <mi>W</mi>
+      <mi>t</mi>
+    </mfrac>
+    </math>
+   <br>
+   and we also know W=VQ
+   <br>
+   replacing the values we get P=
+   <math display="inline">
+   <mfrac>
+       <mi>VQ</mi>
+       <mi>t</mi>
+   </mfrac>
+   </math>
+   which can be written as
+   V
+   ×
+   <math display="inline">
+   <mfrac>
+       <mi>Q</mi>
+       <mi>t</mi>
+   </mfrac>
+   </math> <br>
+   this implies P=VI <br>
+   now we know that V=IR <br>
+   plugging this in our equation, we can say, <br>
+   P=I²R
+   that means P∝R
+   meaning one with more resistance has more power and more glow!🌞
+   </p>
+   </div>
+   <div class="math-for-parallel">
+       <p class="math-parallel">
+          We know that from the fundamental definition of Power (P) = <math display="inline">
+    <mfrac>
+      <mi>W</mi>
+      <mi>t</mi>
+    </mfrac>
+    </math>
+   <br>
+   and we also know W=VQ
+   <br>
+   replacing the values we get P=
+   <math display="inline">
+   <mfrac>
+       <mi>VQ</mi>
+       <mi>t</mi>
+   </mfrac>
+   </math>
+   which can be written as
+   V
+   ×
+   <math display="inline">
+   <mfrac>
+       <mi>Q</mi>
+       <mi>t</mi>
+   </mfrac>
+   </math> <br>
+   this implies P=VI <br>
+   now we know that V=IR <br>
+   so, <math display="inline">
+       <mfrac>
+           <mi>V</mi>
+           <mi>R</mi>
+       </mfrac>
+   </math>
+   So, P=
+   <math display="inline">
+       <mfrac>
+           <mi>V²</mi>
+           <mi>R</mi>
+       </mfrac>
+   </math>
+   Here V is constant for both of the bulbs, So
+   P∝<math display="inline">
+       <mfrac>
+           <mi>1</mi>
+           <mi>R</mi>
+       </mfrac>
+   </math>
+   meaning more power has less resistance and that implies more glow, so the first bulb will glow brighter! 🌞
+       </p>
+   </div>
+</div>
+</div>
+      <p class="credits">Developed by ORKO. Fueled by kygo beats</p>
+</body>
+</html>
